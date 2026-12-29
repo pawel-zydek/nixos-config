@@ -7,7 +7,7 @@ in
   programs.gnome-shell = {
     enable = true;
     extensions = map (package: { inherit package; }) (with pkgs.gnomeExtensions; [
-      advanced-media-controller   # zamiast Media Controls (porzucone, bez obsługi GNOME 50)
+      advanced-media-controller   # zamiast Media Controls (porzucone, bez obsługi nowych wersji GNOME)
       appindicator                # to samo co "Ubuntu AppIndicators"
       bluetooth-quick-connect
       caffeine
@@ -16,7 +16,6 @@ in
       lock-keys-2                 # lockkeys@vaina.lt; wersja febueldo obsługuje tylko GNOME 48
       removable-drive-menu
       runcat
-      top-bar-organizer
       vitals
     ]);
   };

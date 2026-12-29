@@ -15,5 +15,5 @@
   ];
 
   # wersja z pierwszego wdrożenia; nie zmieniamy przy aktualizacjach
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }

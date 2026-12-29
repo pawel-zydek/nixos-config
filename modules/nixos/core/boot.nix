@@ -11,7 +11,6 @@
     theme = "spinner";
   };
   boot.consoleLogLevel = 0;
-  boot.initrd.verbose = false;
   boot.kernelParams = [ "quiet" "splash" "udev.log_level=3" ];
 
   # Swap w RAM (bez partycji swap)

@@ -32,5 +32,5 @@
   my.programs.gaming.enable = true;
 
   # Wersja systemu, na której pierwotnie zainstalowano NixOS - nie zmieniać
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }
