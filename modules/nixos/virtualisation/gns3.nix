@@ -13,7 +13,7 @@ in
       gns3-server          # lokalny serwer uruchamiany przez GUI
       dynamips             # emulator routerów Cisco (obrazy IOS we własnym zakresie)
       vpcs                 # proste wirtualne PC
-      (lib.lowPrio inetutils)  # telnet - konsole węzłów (VPCS, routery); lowPrio: nie zasłania ping/hostname
+      (lib.lowPrio inetutils)  # telnet - konsole węzłów (terminal: patrz README); lowPrio: nie zasłania ping/hostname
       # ubridge NIE jest tu dodany: używamy wersji z uprawnieniami z /run/wrappers/bin
     ];
 

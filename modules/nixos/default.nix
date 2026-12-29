@@ -14,10 +14,10 @@
     ./core/packages.nix
     ./core/home-manager.nix
 
-    ./storage/zfs.nix
+    ./storage/btrfs.nix
     ./storage/ntfs.nix
 
-    ./desktop/plasma.nix
+    ./desktop/gnome.nix
     ./desktop/audio.nix
 
     ./hardware/firmware.nix
@@ -31,6 +31,7 @@
     ./virtualisation/gns3.nix
 
     ./programs/wireshark.nix
+    ./programs/network-tools.nix
     ./programs/optical.nix
     ./programs/gaming.nix
   ];

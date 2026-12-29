@@ -5,13 +5,12 @@ let
   cfg = config.my.programs.optical;
 in
 {
-  options.my.programs.optical.enable = lib.mkEnableOption "napęd optyczny: K3b, rippowanie CD";
+  options.my.programs.optical.enable = lib.mkEnableOption "napęd optyczny: Sound Juicer (rippowanie CD), Brasero (wypalanie)";
 
   config = lib.mkIf cfg.enable {
-    programs.k3b.enable = true;
-
     environment.systemPackages = with pkgs; [
-      kdePackages.audex      # rippowanie CD
+      sound-juicer           # rippowanie CD do FLAC/MP3/Ogg
+      brasero                # wypalanie płyt
       cdparanoia             # odczyt płyt audio
     ];
 

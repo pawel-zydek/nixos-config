@@ -6,7 +6,7 @@ in
   options.my.hardware.bluetooth.enable = lib.mkEnableOption "Bluetooth";
 
   config = lib.mkIf cfg.enable {
-    # Słuchawki, myszka; Plasma dostarcza applet
+    # Słuchawki, myszka; GNOME ma własną obsługę w menu systemowym
     hardware.bluetooth = {
       enable = true;
       powerOnBoot = true;

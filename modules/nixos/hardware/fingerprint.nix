@@ -8,9 +8,14 @@ in
   config = lib.mkIf cfg.enable {
     services.fprintd.enable = true;
 
-    # Logowanie (SDDM i konsola) tylko hasłem: odcisk nie odblokowuje KWallet,
-    # a pam_fprintd czeka ~30 s na palec, zanim sprawdzi hasło.
-    # Uwaga: SDDM korzysta z reguł usługi "login", więc wyłączamy ją tutaj.
-    security.pam.services.login.fprintAuth = false;
+    # Ekran logowania GDM tylko hasłem: odcisk nie odblokowuje pęku kluczy GNOME,
+    # więc zaraz po zalogowaniu i tak pojawiałoby się pytanie o hasło.
+    # Ekran blokady i sudo nadal przyjmują odcisk palca.
+    # (Logowanie w konsoli bez odcisku ustawia już sam moduł GDM.)
+    programs.dconf.profiles.gdm.databases = lib.mkIf config.services.displayManager.gdm.enable (
+      lib.mkBefore [
+        { settings."org/gnome/login-screen".enable-fingerprint-authentication = false; }
+      ]
+    );
   };
 }

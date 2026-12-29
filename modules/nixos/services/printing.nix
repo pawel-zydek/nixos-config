@@ -31,6 +31,6 @@ in
     users.users.${config.my.user}.extraGroups = [ "scanner" "lp" ];
 
     # Program do skanowania
-    environment.systemPackages = [ pkgs.kdePackages.skanpage ];
+    environment.systemPackages = [ pkgs.simple-scan ];
   };
 }

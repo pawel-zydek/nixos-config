@@ -25,7 +25,7 @@
       syntax on
       filetype plugin indent on
 
-      " Pełne kolory (Konsole je obsługuje)
+      " Pełne kolory (Ptyxis je obsługuje)
       if has('termguicolors')
         set termguicolors
       endif

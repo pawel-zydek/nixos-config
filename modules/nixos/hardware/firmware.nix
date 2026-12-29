@@ -9,7 +9,7 @@ in
     # Firmware (m.in. karta Wi-Fi Intel, mikrokod CPU)
     hardware.enableRedistributableFirmware = true;
 
-    # Aktualizacje firmware/BIOS z poziomu systemu (Discover jest wyłączony):
+    # Aktualizacje firmware/BIOS z poziomu systemu:
     #   fwupdmgr refresh && fwupdmgr update
     services.fwupd.enable = true;
   };
