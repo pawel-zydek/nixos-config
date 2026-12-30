@@ -14,4 +14,6 @@
       credential.helper = "libsecret";
     };
   };
+  # GitHub z terminala; `gh auth login` loguje przez przeglądarkę i obsługuje git push
+  programs.gh.enable = true;
 }
