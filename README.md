@@ -51,13 +51,13 @@ Formatowanie całego repo: `nix fmt`.
 | Sniffer z GUI | Wireshark | `programs/wireshark.nix` |
 | Pliki, tekst w konsoli | mc, vim | `core/packages.nix`, `home/vim.nix` |
 | Internet i poczta | Firefox, Thunderbird | `home/firefox.nix`, `home/thunderbird.nix` |
-| Biuro, notatki, nauka | LibreOffice, Obsidian, Anki, Dialect, draw.io | `home/packages.nix` |
-| Multimedia | VLC, Gapless, Spotify, Podcasty, Ear Tag, Kdenlive | `home/packages.nix` |
+| Biuro, notatki, nauka | LibreOffice (Writer, Calc, Impress), Obsidian, Anki, draw.io | `home/packages.nix` |
+| Multimedia | VLC, Gapless, Spotify, Ear Tag | `home/packages.nix` |
 | RSS | Newsflash | `home/packages.nix` |
 | Zdalny pulpit (VNC/RDP) | Remmina | `home/packages.nix` |
 | Hasła i klucze | Bitwarden, KeePassXC, Seahorse | `core/packages.nix`, `home/packages.nix`, `desktop/gnome.nix` |
 | ISO na USB | Impresja (Impression) | `home/packages.nix` |
-| Płyty CD | Sound Juicer (zgrywanie), Brasero (wypalanie) | `programs/optical.nix` |
+| Płyty CD | Sound Juicer (zgrywanie) | `programs/optical.nix` |
 | Gry | Steam | `programs/gaming.nix` |
 | Wirtualizacja | virt-manager, GNS3 | `virtualisation/` |
 

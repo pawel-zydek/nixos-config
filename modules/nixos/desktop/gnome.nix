@@ -41,6 +41,7 @@ in
       loupe                   # przeglądarka obrazów
       papers                  # przeglądarka PDF
       baobab                  # zużycie dysku
+      file-roller             # archiwa: podgląd, pakowanie, rozpakowywanie
     ];
 
     programs.gnome-disks.enable = true;         # dyski i partycje
@@ -49,6 +50,13 @@ in
 
     # Nowa karta terminala otwiera się w bieżącym katalogu
     programs.bash.vteIntegration = true;
+
+    # Terminal dla programów konsolowych uruchamianych z menu (btop, htop, vim, mc...).
+    # GNOME nie zna Ptyxis, więc bez tego zgłasza, że nie może znaleźć terminala.
+    xdg.terminal-exec = {
+      enable = true;
+      settings.default = [ "org.gnome.Ptyxis.desktop" ];
+    };
 
     # Domyślne programy (przy core-apps = false trzeba je wskazać samemu)
     xdg.mime.defaultApplications = {
